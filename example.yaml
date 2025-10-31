@@ -1,0 +1,8 @@
+procs:
+  timer:
+    shell: bash -c "while true; do date; sleep 1; done"
+  counter:
+    shell: bash -c "for i in {1..100}; do echo Count $i; sleep 0.5; done"
+  ls:
+    cwd: /tmp
+    shell: ls -la
